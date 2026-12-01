@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 04163d0141d21014c98ead58bf03d072
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - cubemap: {fileID: 8400000, guid: 3ca703785ef84d84ab52033597662926, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
